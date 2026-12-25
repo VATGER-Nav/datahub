@@ -1434,7 +1434,7 @@
     },
     {
         "logon": "EDDL_W_GND",
-        "frequency": "121.680",
+        "frequency": "121.965",
         "abbreviation": "DLGW",
         "description": "Düsseldorf Ground (West)",
         "schedule_show_booked": [
