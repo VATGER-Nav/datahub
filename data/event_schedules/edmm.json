@@ -66,13 +66,5 @@
       "EDMM_HOF_CTR",
       "EDMM_HAL_CTR"
     ]
-  },
-  {
-    "rule": "every_X_days",
-    "one_date": "2024-02-15",
-    "days": "14",
-    "booking": [
-      "EDMM_GER_CTR"
-    ]
   }
 ]
