@@ -19,7 +19,7 @@
   },
   {
     "rule": "every_X_days",
-    "one_date": "2026-08-19",
+    "one_date": "2027-06-01",
     "days": "21",
     "booking": [
       "EDDM",
@@ -34,7 +34,7 @@
   },
   {
     "rule": "every_X_days",
-    "one_date": "2026-08-26",
+    "one_date": "2027-01-13",
     "days": "21",
     "booking": [
       "EDDM",
